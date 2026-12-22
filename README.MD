@@ -201,6 +201,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 - [Menot](https://www.menot.xyz) - Simple expense and finance tracker for multiple currencies, including crypto.
 - [Just Simple Finance](https://www.justsimple.finance) - An easy-to-use personal finance app (iOS and Android).
 - [ezBookkeeping](https://github.com/mayswind/ezbookkeeping) - A lightweight, self-hosted personal finance and bookkeeping app.
+- [RetireStudio](https://retirestudio.app) - Interactive retirement and net-worth planner with 78-country tax modeling, multi-currency portfolios, and Monte Carlo simulation.
 
 ## Devices and Wearables
 
